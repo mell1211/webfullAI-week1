@@ -1,0 +1,29 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 87.5%;
+    margin: 20px;
+}
+
+h1 {
+    color: #008080; /* Màu xanh teal đúng mẫu */
+}
+
+label {
+    width: 6em;
+    float: left;
+    margin-bottom: 0.5em;
+}
+
+input[type="text"], input[type="email"] {
+    width: 15em;
+    margin-left: 0.5em;
+    margin-bottom: 0.5em;
+}
+
+br {
+    clear: left;
+}
+
+#submit {
+    margin-left: 6.5em;
+}
